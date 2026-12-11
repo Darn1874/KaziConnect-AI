@@ -1,0 +1,1 @@
+Serve only `public/`; keep `.env` private; use HTTPS in production; set APP_DEBUG=false; use strong DB credentials; add SMTP, email verification, rate limiting, password reset, audit logs, privacy and data deletion workflows before public launch. Employer verification and scam checks require human review; AI is advisory.

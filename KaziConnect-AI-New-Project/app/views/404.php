@@ -1,0 +1,1 @@
+<div class="auth"><h1>Page not found</h1><a href="<?=e(url())?>">Return home</a></div>
